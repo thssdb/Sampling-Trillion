@@ -1,0 +1,1218 @@
+[
+  {
+    "path": "chronos/10m_u_component_of_wind",
+    "weight": 0.75
+  },
+  {
+    "path": "chronos/10m_v_component_of_wind",
+    "weight": 0.75
+  },
+  {
+    "path": "chronos/2m_temperature",
+    "weight": 1.0
+  },
+  {
+    "path": "chronos/geopotential",
+    "weight": 0.25
+  },
+  {
+    "path": "chronos/potential_vorticity",
+    "weight": 0.25
+  },
+  {
+    "path": "chronos/relative_humidity",
+    "weight": 0.25
+  },
+  {
+    "path": "chronos/specific_humidity",
+    "weight": 0.5
+  },
+  {
+    "path": "chronos/temperature",
+    "weight": 0.25
+  },
+  {
+    "path": "chronos/toa_incident_solar_radiation",
+    "weight": 0.75
+  },
+  {
+    "path": "chronos/total_cloud_cover",
+    "weight": 0.75
+  },
+  {
+    "path": "chronos/total_precipitation",
+    "weight": 0.75
+  },
+  {
+    "path": "chronos/u_component_of_wind",
+    "weight": 0.25
+  },
+  {
+    "path": "chronos/v_component_of_wind",
+    "weight": 0.25
+  },
+  {
+    "path": "chronos/vorticity",
+    "weight": 1.0
+  },
+  {
+    "path": "chronos/weatherbench_daily",
+    "weight": 0.5
+  },
+  {
+    "path": "chronos/weatherbench_weekly",
+    "weight": 0.75
+  },
+  {
+    "path": "chronos_in_domain/electricity_15min",
+    "weight": 1.0
+  },
+  {
+    "path": "chronos_in_domain/m4_daily",
+    "weight": 1.5
+  },
+  {
+    "path": "chronos_in_domain/m4_hourly",
+    "weight": 2.0
+  },
+  {
+    "path": "chronos_in_domain/m4_monthly",
+    "weight": 1.5
+  },
+  {
+    "path": "chronos_in_domain/m4_weekly",
+    "weight": 2.0
+  },
+  {
+    "path": "chronos_in_domain/monash_electricity_hourly",
+    "weight": 1.5
+  },
+  {
+    "path": "chronos_in_domain/monash_electricity_weekly",
+    "weight": 2.0
+  },
+  {
+    "path": "chronos_in_domain/monash_kdd_cup_2018",
+    "weight": 2.0
+  },
+  {
+    "path": "chronos_in_domain/monash_london_smart_meters",
+    "weight": 1.0
+  },
+  {
+    "path": "chronos_in_domain/monash_pedestrian_counts",
+    "weight": 1.5
+  },
+  {
+    "path": "chronos_in_domain/monash_rideshare",
+    "weight": 2.0
+  },
+  {
+    "path": "chronos_in_domain/monash_saugeenday",
+    "weight": 2.0
+  },
+  {
+    "path": "chronos_in_domain/monash_temperature_rain",
+    "weight": 1.5
+  },
+  {
+    "path": "chronos_in_domain/solar",
+    "weight": 1.0
+  },
+  {
+    "path": "chronos_in_domain/solar_1h",
+    "weight": 1.0
+  },
+  {
+    "path": "chronos_in_domain/taxi_30min",
+    "weight": 1.5
+  },
+  {
+    "path": "chronos_in_domain/uber_tlc_daily",
+    "weight": 2.0
+  },
+  {
+    "path": "chronos_in_domain/uber_tlc_hourly",
+    "weight": 2.0
+  },
+  {
+    "path": "chronos_in_domain/ushcn_daily",
+    "weight": 1.0
+  },
+  {
+    "path": "chronos_without_wb/ercot",
+    "weight": 2.0
+  },
+  {
+    "path": "chronos_without_wb/exchange_rate",
+    "weight": 2.0
+  },
+  {
+    "path": "chronos_without_wb/m4_daily",
+    "weight": 1.5
+  },
+  {
+    "path": "chronos_without_wb/m4_hourly",
+    "weight": 2.0
+  },
+  {
+    "path": "chronos_without_wb/m4_monthly",
+    "weight": 2.0
+  },
+  {
+    "path": "chronos_without_wb/m4_quarterly",
+    "weight": 2.0
+  },
+  {
+    "path": "chronos_without_wb/m4_weekly",
+    "weight": 2.0
+  },
+  {
+    "path": "chronos_without_wb/m5",
+    "weight": 1.5
+  },
+  {
+    "path": "chronos_without_wb/mexico_city_bikes",
+    "weight": 1.5
+  },
+  {
+    "path": "chronos_without_wb/monash_australian_electricity",
+    "weight": 2.0
+  },
+  {
+    "path": "chronos_without_wb/monash_electricity_hourly",
+    "weight": 1.5
+  },
+  {
+    "path": "chronos_without_wb/monash_kdd_cup_2018",
+    "weight": 1.5
+  },
+  {
+    "path": "chronos_without_wb/monash_london_smart_meters",
+    "weight": 1.0
+  },
+  {
+    "path": "chronos_without_wb/monash_pedestrian_counts",
+    "weight": 1.5
+  },
+  {
+    "path": "chronos_without_wb/monash_traffic",
+    "weight": 1.5
+  },
+  {
+    "path": "chronos_without_wb/monash_weather",
+    "weight": 1.0
+  },
+  {
+    "path": "chronos_without_wb/taxi_30min",
+    "weight": 1.5
+  },
+  {
+    "path": "chronos_without_wb/uber_tlc_hourly",
+    "weight": 2.0
+  },
+  {
+    "path": "chronos_without_wb/wiki_daily_100k",
+    "weight": 0.75
+  },
+  {
+    "path": "chronos_without_wb/wind_farms_hourly",
+    "weight": 2.0
+  },
+  {
+    "path": "era5_12h/0",
+    "weight": 0.75
+  },
+  {
+    "path": "era5_12h/1",
+    "weight": 0.75
+  },
+  {
+    "path": "era5_12h/10",
+    "weight": 0.75
+  },
+  {
+    "path": "era5_12h/11",
+    "weight": 0.75
+  },
+  {
+    "path": "era5_12h/12",
+    "weight": 0.75
+  },
+  {
+    "path": "era5_12h/2",
+    "weight": 0.75
+  },
+  {
+    "path": "era5_12h/3",
+    "weight": 0.75
+  },
+  {
+    "path": "era5_12h/4",
+    "weight": 0.75
+  },
+  {
+    "path": "era5_12h/5",
+    "weight": 0.75
+  },
+  {
+    "path": "era5_12h/6",
+    "weight": 0.75
+  },
+  {
+    "path": "era5_12h/7",
+    "weight": 0.75
+  },
+  {
+    "path": "era5_12h/8",
+    "weight": 0.75
+  },
+  {
+    "path": "era5_12h/9",
+    "weight": 0.75
+  },
+  {
+    "path": "era5_12h/surface",
+    "weight": 0.75
+  },
+  {
+    "path": "era5_day/0",
+    "weight": 0.25
+  },
+  {
+    "path": "era5_day/1",
+    "weight": 0.25
+  },
+  {
+    "path": "era5_day/10",
+    "weight": 0.25
+  },
+  {
+    "path": "era5_day/11",
+    "weight": 0.25
+  },
+  {
+    "path": "era5_day/12",
+    "weight": 0.25
+  },
+  {
+    "path": "era5_day/2",
+    "weight": 0.25
+  },
+  {
+    "path": "era5_day/3",
+    "weight": 0.25
+  },
+  {
+    "path": "era5_day/4",
+    "weight": 0.25
+  },
+  {
+    "path": "era5_day/5",
+    "weight": 0.25
+  },
+  {
+    "path": "era5_day/6",
+    "weight": 0.25
+  },
+  {
+    "path": "era5_day/7",
+    "weight": 0.25
+  },
+  {
+    "path": "era5_day/8",
+    "weight": 0.25
+  },
+  {
+    "path": "era5_day/9",
+    "weight": 0.25
+  },
+  {
+    "path": "era5_day/surface",
+    "weight": 0.25
+  },
+  {
+    "path": "era5_week/0",
+    "weight": 0.5
+  },
+  {
+    "path": "era5_week/1",
+    "weight": 0.5
+  },
+  {
+    "path": "era5_week/10",
+    "weight": 0.5
+  },
+  {
+    "path": "era5_week/11",
+    "weight": 0.5
+  },
+  {
+    "path": "era5_week/12",
+    "weight": 0.5
+  },
+  {
+    "path": "era5_week/2",
+    "weight": 0.5
+  },
+  {
+    "path": "era5_week/3",
+    "weight": 0.5
+  },
+  {
+    "path": "era5_week/4",
+    "weight": 0.5
+  },
+  {
+    "path": "era5_week/5",
+    "weight": 0.5
+  },
+  {
+    "path": "era5_week/6",
+    "weight": 0.5
+  },
+  {
+    "path": "era5_week/7",
+    "weight": 0.5
+  },
+  {
+    "path": "era5_week/8",
+    "weight": 0.5
+  },
+  {
+    "path": "era5_week/9",
+    "weight": 0.5
+  },
+  {
+    "path": "era5_week/surface",
+    "weight": 0.5
+  },
+  {
+    "path": "industrial_data/GREEND_1",
+    "weight": 1.0
+  },
+  {
+    "path": "industrial_data/GREEND_2",
+    "weight": 0.75
+  },
+  {
+    "path": "industrial_data/eco_data",
+    "weight": 0.75
+  },
+  {
+    "path": "industrial_data/phm_data",
+    "weight": 1.0
+  },
+  {
+    "path": "lotsa/BEIJING_SUBWAY_30MIN",
+    "weight": 2.0
+  },
+  {
+    "path": "lotsa/HZMETRO",
+    "weight": 2.0
+  },
+  {
+    "path": "lotsa/LOOP_SEATTLE",
+    "weight": 1.0
+  },
+  {
+    "path": "lotsa/LOS_LOOP",
+    "weight": 1.5
+  },
+  {
+    "path": "lotsa/M_DENSE",
+    "weight": 2.0
+  },
+  {
+    "path": "lotsa/PEMS03",
+    "weight": 1.5
+  },
+  {
+    "path": "lotsa/PEMS04",
+    "weight": 1.5
+  },
+  {
+    "path": "lotsa/PEMS07",
+    "weight": 1.5
+  },
+  {
+    "path": "lotsa/PEMS08",
+    "weight": 1.5
+  },
+  {
+    "path": "lotsa/PEMS_BAY",
+    "weight": 1.5
+  },
+  {
+    "path": "lotsa/Q-TRAFFIC",
+    "weight": 0.75
+  },
+  {
+    "path": "lotsa/SHMETRO",
+    "weight": 1.5
+  },
+  {
+    "path": "lotsa/SZ_TAXI",
+    "weight": 2.0
+  },
+  {
+    "path": "lotsa/alibaba_cluster_trace_2018",
+    "weight": 1.0
+  },
+  {
+    "path": "lotsa/australian_electricity_demand",
+    "weight": 2.0
+  },
+  {
+    "path": "lotsa/azure_vm_traces_2017",
+    "weight": 0.75
+  },
+  {
+    "path": "lotsa/bdg-2_bear",
+    "weight": 2.0
+  },
+  {
+    "path": "lotsa/bdg-2_fox",
+    "weight": 2.0
+  },
+  {
+    "path": "lotsa/bdg-2_panther",
+    "weight": 2.0
+  },
+  {
+    "path": "lotsa/bdg-2_rat",
+    "weight": 1.5
+  },
+  {
+    "path": "lotsa/beijing_air_quality",
+    "weight": 1.5
+  },
+  {
+    "path": "lotsa/bitcoin_with_missing",
+    "weight": 2.0
+  },
+  {
+    "path": "lotsa/borealis",
+    "weight": 2.0
+  },
+  {
+    "path": "lotsa/borg_cluster_data_2011",
+    "weight": 0.75
+  },
+  {
+    "path": "lotsa/buildings_900k",
+    "weight": 0.25
+  },
+  {
+    "path": "lotsa/bull",
+    "weight": 2.0
+  },
+  {
+    "path": "lotsa/cdc_fluview_ilinet",
+    "weight": 2.0
+  },
+  {
+    "path": "lotsa/cdc_fluview_who_nrevss",
+    "weight": 2.0
+  },
+  {
+    "path": "lotsa/china_air_quality",
+    "weight": 1.5
+  },
+  {
+    "path": "lotsa/cmip6_1850",
+    "weight": 0.5
+  },
+  {
+    "path": "lotsa/cmip6_1855",
+    "weight": 0.5
+  },
+  {
+    "path": "lotsa/cmip6_1860",
+    "weight": 0.5
+  },
+  {
+    "path": "lotsa/cmip6_1865",
+    "weight": 0.5
+  },
+  {
+    "path": "lotsa/cmip6_1870",
+    "weight": 0.5
+  },
+  {
+    "path": "lotsa/cmip6_1875",
+    "weight": 0.5
+  },
+  {
+    "path": "lotsa/cmip6_1880",
+    "weight": 0.5
+  },
+  {
+    "path": "lotsa/cmip6_1885",
+    "weight": 0.5
+  },
+  {
+    "path": "lotsa/cmip6_1890",
+    "weight": 0.5
+  },
+  {
+    "path": "lotsa/cmip6_1895",
+    "weight": 0.5
+  },
+  {
+    "path": "lotsa/cmip6_1900",
+    "weight": 0.5
+  },
+  {
+    "path": "lotsa/cmip6_1905",
+    "weight": 0.5
+  },
+  {
+    "path": "lotsa/cmip6_1910",
+    "weight": 0.5
+  },
+  {
+    "path": "lotsa/cmip6_1915",
+    "weight": 0.5
+  },
+  {
+    "path": "lotsa/cmip6_1920",
+    "weight": 0.5
+  },
+  {
+    "path": "lotsa/cmip6_1925",
+    "weight": 0.5
+  },
+  {
+    "path": "lotsa/cmip6_1930",
+    "weight": 0.5
+  },
+  {
+    "path": "lotsa/cmip6_1935",
+    "weight": 0.5
+  },
+  {
+    "path": "lotsa/cmip6_1940",
+    "weight": 0.5
+  },
+  {
+    "path": "lotsa/cmip6_1945",
+    "weight": 0.5
+  },
+  {
+    "path": "lotsa/cmip6_1950",
+    "weight": 0.5
+  },
+  {
+    "path": "lotsa/cmip6_1955",
+    "weight": 0.5
+  },
+  {
+    "path": "lotsa/cmip6_1960",
+    "weight": 0.5
+  },
+  {
+    "path": "lotsa/cmip6_1965",
+    "weight": 0.5
+  },
+  {
+    "path": "lotsa/cmip6_1970",
+    "weight": 0.5
+  },
+  {
+    "path": "lotsa/cmip6_1975",
+    "weight": 0.5
+  },
+  {
+    "path": "lotsa/cmip6_1980",
+    "weight": 0.5
+  },
+  {
+    "path": "lotsa/cmip6_1985",
+    "weight": 0.5
+  },
+  {
+    "path": "lotsa/cmip6_1990",
+    "weight": 0.5
+  },
+  {
+    "path": "lotsa/cmip6_1995",
+    "weight": 0.5
+  },
+  {
+    "path": "lotsa/cmip6_2000",
+    "weight": 0.5
+  },
+  {
+    "path": "lotsa/cmip6_2005",
+    "weight": 0.5
+  },
+  {
+    "path": "lotsa/cmip6_2010",
+    "weight": 0.5
+  },
+  {
+    "path": "lotsa/cockatoo",
+    "weight": 2.0
+  },
+  {
+    "path": "lotsa/covid19_energy",
+    "weight": 2.0
+  },
+  {
+    "path": "lotsa/covid_mobility",
+    "weight": 2.0
+  },
+  {
+    "path": "lotsa/elecdemand",
+    "weight": 2.0
+  },
+  {
+    "path": "lotsa/elf",
+    "weight": 2.0
+  },
+  {
+    "path": "lotsa/extended_web_traffic_with_missing",
+    "weight": 0.75
+  },
+  {
+    "path": "lotsa/favorita_sales",
+    "weight": 1.0
+  },
+  {
+    "path": "lotsa/favorita_transactions",
+    "weight": 2.0
+  },
+  {
+    "path": "lotsa/fred_md",
+    "weight": 2.0
+  },
+  {
+    "path": "lotsa/gfc12_load",
+    "weight": 2.0
+  },
+  {
+    "path": "lotsa/gfc14_load",
+    "weight": 2.0
+  },
+  {
+    "path": "lotsa/gfc17_load",
+    "weight": 2.0
+  },
+  {
+    "path": "lotsa/hierarchical_sales",
+    "weight": 2.0
+  },
+  {
+    "path": "lotsa/hog",
+    "weight": 2.0
+  },
+  {
+    "path": "lotsa/ideal",
+    "weight": 2.0
+  },
+  {
+    "path": "lotsa/kdd2022",
+    "weight": 1.5
+  },
+  {
+    "path": "lotsa/kdd_cup_2018_with_missing",
+    "weight": 2.0
+  },
+  {
+    "path": "lotsa/largest_2017",
+    "weight": 0.75
+  },
+  {
+    "path": "lotsa/largest_2018",
+    "weight": 0.75
+  },
+  {
+    "path": "lotsa/largest_2019",
+    "weight": 0.75
+  },
+  {
+    "path": "lotsa/largest_2020",
+    "weight": 0.75
+  },
+  {
+    "path": "lotsa/largest_2021",
+    "weight": 0.75
+  },
+  {
+    "path": "lotsa/lcl",
+    "weight": 1.5
+  },
+  {
+    "path": "lotsa/london_smart_meters_with_missing",
+    "weight": 1.0
+  },
+  {
+    "path": "lotsa/m4_daily",
+    "weight": 1.0
+  },
+  {
+    "path": "lotsa/m4_hourly",
+    "weight": 2.0
+  },
+  {
+    "path": "lotsa/m4_monthly",
+    "weight": 1.5
+  },
+  {
+    "path": "lotsa/m4_weekly",
+    "weight": 2.0
+  },
+  {
+    "path": "lotsa/m5",
+    "weight": 1.5
+  },
+  {
+    "path": "lotsa/nn5_daily_with_missing",
+    "weight": 2.0
+  },
+  {
+    "path": "lotsa/oikolab_weather",
+    "weight": 2.0
+  },
+  {
+    "path": "lotsa/pdb",
+    "weight": 2.0
+  },
+  {
+    "path": "lotsa/pedestrian_counts",
+    "weight": 1.5
+  },
+  {
+    "path": "lotsa/project_tycho",
+    "weight": 2.0
+  },
+  {
+    "path": "lotsa/residential_load_power",
+    "weight": 0.75
+  },
+  {
+    "path": "lotsa/residential_pv_power",
+    "weight": 1.0
+  },
+  {
+    "path": "lotsa/restaurant",
+    "weight": 2.0
+  },
+  {
+    "path": "lotsa/rideshare_with_missing",
+    "weight": 2.0
+  },
+  {
+    "path": "lotsa/saugeenday",
+    "weight": 2.0
+  },
+  {
+    "path": "lotsa/sceaux",
+    "weight": 2.0
+  },
+  {
+    "path": "lotsa/smart",
+    "weight": 2.0
+  },
+  {
+    "path": "lotsa/solar_power",
+    "weight": 2.0
+  },
+  {
+    "path": "lotsa/spain",
+    "weight": 2.0
+  },
+  {
+    "path": "lotsa/subseasonal",
+    "weight": 1.0
+  },
+  {
+    "path": "lotsa/subseasonal_precip",
+    "weight": 1.5
+  },
+  {
+    "path": "lotsa/sunspot_with_missing",
+    "weight": 2.0
+  },
+  {
+    "path": "lotsa/temperature_rain_with_missing",
+    "weight": 1.5
+  },
+  {
+    "path": "lotsa/traffic_hourly",
+    "weight": 1.5
+  },
+  {
+    "path": "lotsa/uber_tlc_hourly",
+    "weight": 2.0
+  },
+  {
+    "path": "lotsa/us_births",
+    "weight": 2.0
+  },
+  {
+    "path": "lotsa/weather",
+    "weight": 1.0
+  },
+  {
+    "path": "lotsa/wiki-rolling_nips",
+    "weight": 1.0
+  },
+  {
+    "path": "lotsa/wind_farms_with_missing",
+    "weight": 1.0
+  },
+  {
+    "path": "lotsa/wind_power",
+    "weight": 2.0
+  },
+  {
+    "path": "other_stock_data/Others1",
+    "weight": 1.0
+  },
+  {
+    "path": "other_stock_data/Others2",
+    "weight": 1.0
+  },
+  {
+    "path": "other_stock_data/Others3",
+    "weight": 1.0
+  },
+  {
+    "path": "processed_era5/era5_1989",
+    "weight": 0.5
+  },
+  {
+    "path": "processed_era5/era5_1990",
+    "weight": 0.5
+  },
+  {
+    "path": "processed_era5/era5_1991",
+    "weight": 0.5
+  },
+  {
+    "path": "processed_era5/era5_1992",
+    "weight": 0.5
+  },
+  {
+    "path": "processed_era5/era5_1993",
+    "weight": 0.5
+  },
+  {
+    "path": "processed_era5/era5_1994",
+    "weight": 0.5
+  },
+  {
+    "path": "processed_era5/era5_1995",
+    "weight": 0.5
+  },
+  {
+    "path": "processed_era5/era5_1996",
+    "weight": 0.5
+  },
+  {
+    "path": "processed_era5/era5_1997",
+    "weight": 0.5
+  },
+  {
+    "path": "processed_era5/era5_1998",
+    "weight": 0.5
+  },
+  {
+    "path": "processed_era5/era5_1999",
+    "weight": 0.5
+  },
+  {
+    "path": "processed_era5/era5_2000",
+    "weight": 0.5
+  },
+  {
+    "path": "processed_era5/era5_2001",
+    "weight": 0.5
+  },
+  {
+    "path": "processed_era5/era5_2002",
+    "weight": 0.5
+  },
+  {
+    "path": "processed_era5/era5_2003",
+    "weight": 0.5
+  },
+  {
+    "path": "processed_era5/era5_2004",
+    "weight": 0.5
+  },
+  {
+    "path": "processed_era5/era5_2005",
+    "weight": 0.5
+  },
+  {
+    "path": "processed_era5/era5_2006",
+    "weight": 0.5
+  },
+  {
+    "path": "processed_era5/era5_2007",
+    "weight": 0.5
+  },
+  {
+    "path": "processed_era5/era5_2008",
+    "weight": 0.5
+  },
+  {
+    "path": "processed_era5/era5_2009",
+    "weight": 0.5
+  },
+  {
+    "path": "processed_era5/era5_2010",
+    "weight": 0.5
+  },
+  {
+    "path": "processed_era5/era5_2011",
+    "weight": 0.5
+  },
+  {
+    "path": "processed_era5/era5_2012",
+    "weight": 0.5
+  },
+  {
+    "path": "processed_era5/era5_2013",
+    "weight": 0.5
+  },
+  {
+    "path": "processed_era5/era5_2014",
+    "weight": 0.5
+  },
+  {
+    "path": "processed_era5/era5_2015",
+    "weight": 0.5
+  },
+  {
+    "path": "processed_era5/era5_2016",
+    "weight": 0.5
+  },
+  {
+    "path": "processed_era5/era5_2017",
+    "weight": 0.5
+  },
+  {
+    "path": "processed_era5/era5_2018",
+    "weight": 0.5
+  },
+  {
+    "path": "processed_era5_one_month/0",
+    "weight": 0.75
+  },
+  {
+    "path": "processed_era5_one_month/1",
+    "weight": 0.75
+  },
+  {
+    "path": "processed_era5_one_month/10",
+    "weight": 0.75
+  },
+  {
+    "path": "processed_era5_one_month/11",
+    "weight": 0.75
+  },
+  {
+    "path": "processed_era5_one_month/12",
+    "weight": 0.75
+  },
+  {
+    "path": "processed_era5_one_month/2",
+    "weight": 0.75
+  },
+  {
+    "path": "processed_era5_one_month/3",
+    "weight": 0.75
+  },
+  {
+    "path": "processed_era5_one_month/4",
+    "weight": 0.75
+  },
+  {
+    "path": "processed_era5_one_month/5",
+    "weight": 0.75
+  },
+  {
+    "path": "processed_era5_one_month/6",
+    "weight": 0.75
+  },
+  {
+    "path": "processed_era5_one_month/7",
+    "weight": 0.75
+  },
+  {
+    "path": "processed_era5_one_month/8",
+    "weight": 0.75
+  },
+  {
+    "path": "processed_era5_one_month/9",
+    "weight": 0.75
+  },
+  {
+    "path": "processed_era5_one_month/surface",
+    "weight": 0.75
+  },
+  {
+    "path": "processed_era5_one_quater/0",
+    "weight": 0.75
+  },
+  {
+    "path": "processed_era5_one_quater/1",
+    "weight": 0.75
+  },
+  {
+    "path": "processed_era5_one_quater/10",
+    "weight": 0.75
+  },
+  {
+    "path": "processed_era5_one_quater/11",
+    "weight": 0.75
+  },
+  {
+    "path": "processed_era5_one_quater/12",
+    "weight": 0.75
+  },
+  {
+    "path": "processed_era5_one_quater/2",
+    "weight": 0.75
+  },
+  {
+    "path": "processed_era5_one_quater/3",
+    "weight": 0.75
+  },
+  {
+    "path": "processed_era5_one_quater/4",
+    "weight": 0.75
+  },
+  {
+    "path": "processed_era5_one_quater/5",
+    "weight": 0.75
+  },
+  {
+    "path": "processed_era5_one_quater/6",
+    "weight": 0.75
+  },
+  {
+    "path": "processed_era5_one_quater/7",
+    "weight": 0.75
+  },
+  {
+    "path": "processed_era5_one_quater/8",
+    "weight": 0.75
+  },
+  {
+    "path": "processed_era5_one_quater/9",
+    "weight": 0.75
+  },
+  {
+    "path": "processed_era5_one_quater/surface",
+    "weight": 0.75
+  },
+  {
+    "path": "remove_low_std/generate_data",
+    "weight": 0.75
+  },
+  {
+    "path": "short_data_filter/with_out_weatherbench",
+    "weight": 0.25
+  },
+  {
+    "path": "stock_data/Commerce",
+    "weight": 0.5
+  },
+  {
+    "path": "stock_data/Comprehensive",
+    "weight": 1.0
+  },
+  {
+    "path": "stock_data/Finance",
+    "weight": 1.0
+  },
+  {
+    "path": "stock_data/Industry",
+    "weight": 0.75
+  },
+  {
+    "path": "stock_data/Industry2",
+    "weight": 0.75
+  },
+  {
+    "path": "stock_data/Industry3",
+    "weight": 0.75
+  },
+  {
+    "path": "stock_data/Utilities",
+    "weight": 0.75
+  },
+  {
+    "path": "stock_data/Utilities2",
+    "weight": 1.0
+  },
+  {
+    "path": "stock_data/realEstate",
+    "weight": 1.0
+  },
+  {
+    "path": "ecg_dataset",
+    "weight": 1
+  },
+  {
+    "path": "lotsa/era5/pressure/0",
+    "weight": 1
+  },
+  {
+    "path": "lotsa/era5/pressure/1",
+    "weight": 1
+  },
+  {
+    "path": "lotsa/era5/pressure/2",
+    "weight": 1
+  },
+  {
+    "path": "lotsa/era5/pressure/3",
+    "weight": 1
+  },
+  {
+    "path": "lotsa/era5/pressure/4",
+    "weight": 1
+  },
+  {
+    "path": "lotsa/era5/pressure/5",
+    "weight": 1
+  },
+  {
+    "path": "lotsa/era5/pressure/6",
+    "weight": 1
+  },
+  {
+    "path": "lotsa/era5/pressure/7",
+    "weight": 1
+  },
+  {
+    "path": "lotsa/era5/pressure/8",
+    "weight": 1
+  },
+  {
+    "path": "lotsa/era5/pressure/9",
+    "weight": 1
+  },
+  {
+    "path": "lotsa/era5/pressure/10",
+    "weight": 1
+  },
+  {
+    "path": "lotsa/era5/pressure/11",
+    "weight": 1
+  },
+  {
+    "path": "lotsa/era5/pressure/12",
+    "weight": 1
+  },
+  {
+    "path": "lotsa/era5/surface",
+    "weight": 1
+  }
+]

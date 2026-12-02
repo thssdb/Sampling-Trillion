@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+**/build/
+**/target/
+/figures/
+/sampling-results/
+/codec/example/
+*.csv
+/evaluation/results/
+*.tsfile
+*.idx
+*.f32
+*.fpp
